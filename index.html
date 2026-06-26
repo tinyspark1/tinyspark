@@ -57,7 +57,7 @@
             <a href="https://x.com/sobatgagal" class="btn-primary" target="_blank" rel="noopener noreferrer">X / Twitter</a>
             <a href="https://github.com/tinyspark1" class="btn-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://t.me/tinyspark18" class="btn-secondary" target="_blank" rel="noopener noreferrer">Telegram</a>
-            <button class="btn-secondary discord-copy" onclick="copyDiscord()">Discord: tiny.spark</button>
+            <button class="btn-secondary discord-copy" onclick="copyDiscord()">Discord</button>
           </div>
         </div>
         <div class="hero-image">
@@ -246,7 +246,7 @@
           </a>
           <button class="contact-link discord-copy" onclick="copyDiscord()">
             <span class="contact-icon">D</span>
-            <span>tiny.spark</span>
+            <span>Discord</span>
           </button>
           <a href="mailto:hello@tinyspark.my.id" class="contact-link">
             <span class="contact-icon">@</span>
@@ -267,13 +267,13 @@
   <script type="module" src="/src/main.js"></script>
   <script>
     function copyDiscord() {
-      navigator.clipboard.writeText('tiny.spark').then(() => {
+      navigator.clipboard.writeText('809083677451092039').then(() => {
         const btn = event.target.closest('.discord-copy');
         const originalText = btn.querySelector('span:last-child') || btn;
         const text = btn.querySelector('span:last-child');
         text.textContent = 'Copied!';
         setTimeout(() => {
-          text.textContent = 'tiny.spark';
+          text.textContent = 'Discord';
         }, 2000);
       });
     }
