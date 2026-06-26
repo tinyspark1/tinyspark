@@ -539,6 +539,14 @@ body {
   color: var(--accent);
 }
 
+.exploring-note {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: 12px;
+  opacity: 0.8;
+}
+
 /* ─── Collaboration Grid ─── */
 .collab-grid {
   display: grid;
