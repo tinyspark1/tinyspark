@@ -4,7 +4,32 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>tinyspark — Web3 Portfolio</title>
-  <link rel="icon" href="/avatar.svg" type="image/svg+xml" />
+  
+  <!-- Primary Meta Tags -->
+  <meta name="description" content="tinyspark — Web3 enthusiast & contributor. GAIB ID Community Moderator, OG at ChainOpera AI. Meme creation, content marketing, community building." />
+  <meta name="keywords" content="tinyspark, web3, crypto, community manager, content creator, meme, defi, gaib, chainopera" />
+  
+  <!-- Open Graph (Facebook, Discord, Telegram) -->
+  <meta property="og:title" content="tinyspark — Web3 Portfolio" />
+  <meta property="og:description" content="Web3 enthusiast & early contributor. GAIB ID community moderator. OG at ChainOpera AI." />
+  <meta property="og:image" content="https://tinyspark.my.id/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:url" content="https://tinyspark.my.id" />
+  <meta property="og:type" content="website" />
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="tinyspark — Web3 Portfolio" />
+  <meta name="twitter:description" content="Web3 enthusiast & early contributor. GAIB ID community moderator. OG at ChainOpera AI." />
+  <meta name="twitter:image" content="https://tinyspark.my.id/og-image.png" />
+  
+  <!-- Additional -->
+  <link rel="canonical" href="https://tinyspark.my.id" />
+  <link rel="icon" type="image/svg+xml" href="/avatar.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  
   <link rel="stylesheet" href="/src/style.css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 </head>
@@ -15,10 +40,13 @@
     <section class="hero">
       <div class="hero-content">
         <div class="hero-text">
-          <span class="hero-label">Web3 Enthusiast & Contributor</span>
+          <span class="hero-label">Web3 Enthusiast & Contributor since 2024</span>
           <h1 class="hero-title">tinyspark</h1>
           <p class="hero-desc">
-            Ready to bring real value to your project. I contribute with full dedication — from creating viral memes and engaging content, to building active communities and delivering eye-catching designs. Not just another member, but a builder who helps projects grow from the ground up.
+            GAIB ID Community Moderator &bull; OG @ ChainOpera AI
+          </p>
+          <p class="hero-subtitle">
+            I find early-stage Web3 projects I genuinely believe in and contribute with full commitment. Memes. Content. Community. Design. Not just a member — a builder who helps projects grow from the ground up.
           </p>
           <div class="hero-badges">
             <span class="badge">GMT+7</span>
@@ -26,10 +54,10 @@
             <span class="badge">Contributor</span>
           </div>
           <div class="hero-links">
-            <a href="https://x.com/sobatgagal" class="btn-primary">X / Twitter</a>
-            <a href="https://github.com/tinyspark1" class="btn-secondary">GitHub</a>
-            <a href="https://t.me/tinyspark18" class="btn-secondary">Telegram</a>
-            <a href="discord://discord.com/users/tiny.spark" class="btn-secondary">Discord</a>
+            <a href="https://x.com/sobatgagal" class="btn-primary" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+            <a href="https://github.com/tinyspark1" class="btn-secondary" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://t.me/tinyspark18" class="btn-secondary" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <button class="btn-secondary discord-copy" onclick="copyDiscord()">Discord: tiny.spark</button>
           </div>
         </div>
         <div class="hero-image">
@@ -73,7 +101,7 @@
         <div class="skill-card">
           <div class="skill-icon">+</div>
           <h3>Open to More</h3>
-          <p>Web development, product videos, project content when trusted</p>
+          <p>Also exploring: web development, video production — open to discussing new challenges.</p>
         </div>
       </div>
     </section>
@@ -85,36 +113,61 @@
         <h2 class="section-title">Projects</h2>
       </div>
       <div class="projects-list">
+        <!-- GAIB -->
         <div class="project-card">
           <div class="project-info">
             <div class="project-meta">
               <span class="project-role-badge">Volunteer</span>
               <span class="project-year">2024–2025</span>
+              <span class="project-status">Active</span>
             </div>
             <h3 class="project-name">GAIB</h3>
-            <p class="project-desc">ID community moderator — translating project updates, keeping community active with memes/content/art, organizing daily events (games, quizzes, weekly AMA).</p>
+            <p class="project-role-title">ID Community Moderator</p>
+            <ul class="project-contributions">
+              <li>Translated project updates from HQ into Indonesian</li>
+              <li>Kept community active daily with memes, content, and art</li>
+              <li>Organized recurring events: daily games, quizzes, weekly AMA</li>
+            </ul>
             <div class="project-links">
-              <a href="https://x.com/sobatgagal/status/1955936472428896547" target="_blank" class="proof-link">Art & Design</a>
-              <a href="https://x.com/sobatgagal/status/1954835133317673266" target="_blank" class="proof-link">Content</a>
-              <a href="https://x.com/sobatgagal/status/1953761516798587267" target="_blank" class="proof-link">Stickers</a>
-              <a href="https://x.com/sobatgagal/status/1950441975666397624" target="_blank" class="proof-link">Meme</a>
+              <a href="https://x.com/sobatgagal/status/1955936472428896547" target="_blank" rel="noopener noreferrer" class="proof-link">Art & Design</a>
+              <a href="https://x.com/sobatgagal/status/1954835133317673266" target="_blank" rel="noopener noreferrer" class="proof-link">Content</a>
+              <a href="https://x.com/sobatgagal/status/1953761516798587267" target="_blank" rel="noopener noreferrer" class="proof-link">Stickers</a>
+              <a href="https://x.com/sobatgagal/status/1950441975666397624" target="_blank" rel="noopener noreferrer" class="proof-link">Meme</a>
             </div>
           </div>
         </div>
+        
+        <!-- ChainOpera AI -->
         <div class="project-card">
           <div class="project-info">
             <div class="project-meta">
               <span class="project-role-badge og">OG / Contributor</span>
               <span class="project-year">2024–2025</span>
+              <span class="project-status">Active</span>
             </div>
             <h3 class="project-name">ChainOpera AI</h3>
-            <p class="project-desc">Meme, art & content creator. OG role earned through merit — reviewed individually, promoted to WIT first, then OG with sustained contribution.</p>
+            <p class="project-role-title">Meme, Art & Content Creator</p>
+            <ul class="project-contributions">
+              <li>OG role earned through merit — reviewed individually</li>
+              <li>Promoted path: Contributor → WIT → OG with sustained contribution</li>
+              <li>Created memes, art, and content threads for the community</li>
+            </ul>
             <div class="project-links">
-              <a href="https://x.com/sobatgagal/status/1959769595147083987" target="_blank" class="proof-link">Content</a>
-              <a href="https://x.com/sobatgagal/status/1959796856101515450" target="_blank" class="proof-link">Content</a>
-              <a href="https://x.com/sobatgagal/status/1944258906399944818" target="_blank" class="proof-link">Meme</a>
+              <a href="https://x.com/sobatgagal/status/1959769595147083987" target="_blank" rel="noopener noreferrer" class="proof-link">Content</a>
+              <a href="https://x.com/sobatgagal/status/1959796856101515450" target="_blank" rel="noopener noreferrer" class="proof-link">Content</a>
+              <a href="https://x.com/sobatgagal/status/1944258906399944818" target="_blank" rel="noopener noreferrer" class="proof-link">Meme</a>
             </div>
           </div>
+        </div>
+      </div>
+      
+      <!-- Currently Exploring -->
+      <div class="currently-exploring">
+        <span class="exploring-label">Currently exploring opportunities in:</span>
+        <div class="exploring-tags">
+          <span class="exploring-tag">DePIN</span>
+          <span class="exploring-tag">AI x Crypto</span>
+          <span class="exploring-tag">Consumer Web3</span>
         </div>
       </div>
     </section>
@@ -145,31 +198,56 @@
       </div>
     </section>
 
+    <!-- Ways to Work Together -->
+    <section class="section">
+      <div class="section-header">
+        <span class="section-number">04</span>
+        <h2 class="section-title">Ways to Work Together</h2>
+      </div>
+      <div class="collab-grid">
+        <div class="collab-card">
+          <div class="collab-icon">1</div>
+          <h3>One-off Project</h3>
+          <p>Need meme packs, design assets, or a content series? I deliver.</p>
+        </div>
+        <div class="collab-card">
+          <div class="collab-icon">2</div>
+          <h3>Ongoing Collaboration</h3>
+          <p>Monthly retainer: community management, content calendar, daily engagement.</p>
+        </div>
+        <div class="collab-card">
+          <div class="collab-icon">3</div>
+          <h3>Full Commitment</h3>
+          <p>I join early-stage projects I believe in — team member level, growth from day one.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- Contact -->
     <section class="section contact-section">
       <div class="section-header">
-        <span class="section-number">04</span>
+        <span class="section-number">05</span>
         <h2 class="section-title">Let's Connect</h2>
       </div>
       <div class="contact-content">
         <p class="contact-desc">Let's build something great together. Whether you need content, community management, or creative work — I'm just a message away.</p>
         <div class="contact-links">
-          <a href="https://x.com/sobatgagal" class="contact-link">
+          <a href="https://x.com/sobatgagal" class="contact-link" target="_blank" rel="noopener noreferrer">
             <span class="contact-icon">X</span>
             <span>@sobatgagal</span>
           </a>
-          <a href="https://github.com/tinyspark1" class="contact-link">
+          <a href="https://github.com/tinyspark1" class="contact-link" target="_blank" rel="noopener noreferrer">
             <span class="contact-icon">G</span>
             <span>GitHub</span>
           </a>
-          <a href="https://t.me/tinyspark18" class="contact-link">
+          <a href="https://t.me/tinyspark18" class="contact-link" target="_blank" rel="noopener noreferrer">
             <span class="contact-icon">T</span>
             <span>Telegram</span>
           </a>
-          <a href="discord://discord.com/users/tiny.spark" class="contact-link">
+          <button class="contact-link discord-copy" onclick="copyDiscord()">
             <span class="contact-icon">D</span>
             <span>tiny.spark</span>
-          </a>
+          </button>
           <a href="mailto:hello@tinyspark.my.id" class="contact-link">
             <span class="contact-icon">@</span>
             <span>Email</span>
@@ -180,11 +258,25 @@
 
     <!-- Footer -->
     <footer class="footer">
+      <p>Last updated: June 2026</p>
       <p>Built with passion by tinyspark</p>
     </footer>
 
   </div>
 
   <script type="module" src="/src/main.js"></script>
+  <script>
+    function copyDiscord() {
+      navigator.clipboard.writeText('tiny.spark').then(() => {
+        const btn = event.target.closest('.discord-copy');
+        const originalText = btn.querySelector('span:last-child') || btn;
+        const text = btn.querySelector('span:last-child');
+        text.textContent = 'Copied!';
+        setTimeout(() => {
+          text.textContent = 'tiny.spark';
+        }, 2000);
+      });
+    }
+  </script>
 </body>
 </html>
