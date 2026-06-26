@@ -1,0 +1,16 @@
+:root {
+  --bg: #F4F4F5;
+  --bg-surface: #FFFFFF;
+  --text: #1A1A1A;
+  --text-muted: #6B7280;
+  --accent: #FF6B35;
+  --accent-dark: #DA4A11;
+  --border: #E5E7EB;
+  --shadow: 0 1px 3px rgba(0,0,0,0.04), 0 1px 2px rgba(0,0,0,0.06);
+  --shadow-hover: 0 4px 12px rgba(0,0,0,0.08);
+  --radius: 12px;
+  --radius-sm: 8px;
+  --font: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --max-width: 680px;
+}
